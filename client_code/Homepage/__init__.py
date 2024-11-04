@@ -85,7 +85,7 @@ class Homepage(HomepageTemplate):
 
   def get_asset(self):
     # Initial values for drop-down menu
-    asset_selected = 'eth'   
+    asset_selected = 'btc'   
     # Update values in case new field in drop-down is selected
     if self.asset_drop_down.selected_value:
       asset_selected = self.asset_drop_down.selected_value
@@ -138,7 +138,7 @@ class Homepage(HomepageTemplate):
   def autoload_button_click(self, **event_args):
     """This method is called when the button is clicked"""
     #anvil.server.call('auto_import_hyblock_multi','ETH')
-    anvil.server.call('auto_import_hyblock_eth')    
+    anvil.server.call('auto_import_hyblock_btc')    
     #anvil.server.call('auto_import_hyblock_bot_btc')    
 
   def test_button_click(self, **event_args):
@@ -174,7 +174,7 @@ class Homepage(HomepageTemplate):
 
   def file_loader_1_change(self, file, **event_args):
     """This method is called when a new file is loaded into this FileLoader"""
-    anvil.server.call('upload_hyblock_table',file, 'hyblock_eth') # Upload Data  
+    anvil.server.call('upload_hyblock_table',file, 'hyblock_btc') # Upload Data  
 
 
 
