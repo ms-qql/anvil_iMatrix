@@ -1,0 +1,201 @@
+components:
+- components:
+  - components:
+    - layout_properties: {full_width_row: true, grid_position: 'WLQREH,MSOTNH'}
+      name: price_plot
+      properties: {height: 355, interactive: true, spacing_above: small, spacing_below: small, tooltip: '', visible: true}
+      type: Plot
+    - layout_properties: {full_width_row: true, grid_position: 'NDBVYY,TTPGIY'}
+      name: strategy_plot
+      properties: {height: 450, interactive: true, spacing_above: small, spacing_below: small, tooltip: '', visible: true}
+      type: Plot
+    - layout_properties: {full_width_row: true, grid_position: 'HXUXPA,LYFKQQ'}
+      name: backtest_equity_plot
+      properties: {height: 450, interactive: true, spacing_above: small, spacing_below: small, tooltip: '', visible: true}
+      type: Plot
+    layout_properties:
+      col_widths: {}
+      full_width_row: true
+      grid_position: ADVYGS,QZJAVB
+    name: card_1_copy_3
+    properties: {background: '', border: '', col_spacing: medium, col_widths: '{}', foreground: '', role: card, spacing_above: small, spacing_below: small, tooltip: '', visible: true, wrap_on: mobile}
+    type: ColumnPanel
+  - components:
+    - layout_properties: {full_width_row: false, grid_position: 'MXNLBD,YSHJDI'}
+      name: label_11
+      properties: {align: left, background: '', bold: true, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Menu, tooltip: '', underline: false, visible: true}
+      type: Label
+    - layout_properties: {grid_position: 'CWKRMS,MKYHVQ'}
+      name: label_2
+      properties:
+        bold: false
+        text: "Start date \n(day/ month/ year)"
+      type: Label
+    - layout_properties: {grid_position: 'CWKRMS,TDOWOD'}
+      name: start_day_drop_down
+      properties: {include_placeholder: true, placeholder: '1'}
+      type: DropDown
+    - layout_properties: {grid_position: 'CWKRMS,BSXAQD'}
+      name: start_month_drop_down
+      properties: {include_placeholder: true, placeholder: '3'}
+      type: DropDown
+    - layout_properties: {grid_position: 'CWKRMS,OMVIHZ'}
+      name: start_year_drop_down
+      properties: {include_placeholder: true, placeholder: '2024'}
+      type: DropDown
+    - layout_properties: {grid_position: 'WDEWNQ,XGLXOS'}
+      name: label_3
+      properties:
+        text: "End date \n(day/ month/ year)"
+      type: Label
+    - layout_properties: {grid_position: 'WDEWNQ,YZQUMG'}
+      name: end_day_drop_down
+      properties: {include_placeholder: true, placeholder: '1'}
+      type: DropDown
+    - layout_properties: {grid_position: 'WDEWNQ,JOSVXG'}
+      name: end_month_drop_down
+      properties: {include_placeholder: true, placeholder: '1'}
+      type: DropDown
+    - layout_properties: {grid_position: 'WDEWNQ,EOVJTJ'}
+      name: end_year_drop_down
+      properties: {include_placeholder: true, placeholder: '2025'}
+      type: DropDown
+    - layout_properties: {grid_position: 'KJUATC,XSRKNJ'}
+      name: label_7
+      properties: {bold: true, text: Algo params}
+      type: Label
+    - layout_properties: {grid_position: 'ESJQRP,OOIUBT'}
+      name: label_8
+      properties: {text: 'Min. peak height:'}
+      type: Label
+    - layout_properties: {grid_position: 'ESJQRP,ZSUTFB'}
+      name: min_peak_text_box
+      properties: {placeholder: '', text: '40'}
+      type: TextBox
+    - layout_properties: {grid_position: 'ESJQRP,NIQQHO'}
+      name: label_9
+      properties: {text: 'Vert. Distance:'}
+      type: Label
+    - layout_properties: {grid_position: 'ESJQRP,MNAURR'}
+      name: vert_dist_text_box
+      properties: {text: '0'}
+      type: TextBox
+    - layout_properties: {grid_position: 'ZQGKWG,BPEHWT'}
+      name: label_12
+      properties: {text: 'Peak Distance:'}
+      type: Label
+    - layout_properties: {grid_position: 'ZQGKWG,FDAETW'}
+      name: peak_dist_text_box
+      properties: {text: '2'}
+      type: TextBox
+    - layout_properties: {grid_position: 'ZQGKWG,LLPGED'}
+      name: label_10
+      properties: {text: 'Peak Width:'}
+      type: Label
+    - layout_properties: {grid_position: 'ZQGKWG,IUWAZR'}
+      name: peak_width_text_box
+      properties: {text: '0'}
+      type: TextBox
+    - layout_properties: {grid_position: 'XCUOLY,EMAAMT'}
+      name: label_13
+      properties: {text: 'Peak Prominence:'}
+      type: Label
+    - layout_properties: {grid_position: 'XCUOLY,TUAYGN'}
+      name: peak_prominence_text_box
+      properties: {text: '3'}
+      type: TextBox
+    - layout_properties: {grid_position: 'XCUOLY,YNMYJL'}
+      name: label_15
+      properties: {text: 'Smooth Factor:'}
+      type: Label
+    - layout_properties: {grid_position: 'XCUOLY,ASJMQI'}
+      name: smooth_factor_text_box
+      properties: {text: '40'}
+      type: TextBox
+    - layout_properties: {grid_position: 'MQXZYB,GVVGKB'}
+      name: label_14
+      properties: {text: 'Rewind:'}
+      type: Label
+    - layout_properties: {grid_position: 'MQXZYB,YDNQVY'}
+      name: rewind_text_box
+      properties: {text: '0'}
+      type: TextBox
+    - layout_properties: {grid_position: 'KOPXMS,JFYFNH'}
+      name: autodate_check_box
+      properties: {checked: true, text: Use Autodate}
+      type: CheckBox
+    - layout_properties: {grid_position: 'KOPXMS,AVXMKV'}
+      name: filter_double_extremes_check_box
+      properties: {checked: true, text: Filter Double Extremes}
+      type: CheckBox
+    - layout_properties: {grid_position: 'NTDUEO,KKMFPQ'}
+      name: label_6
+      properties: {bold: true, text: Asset}
+      type: Label
+    - layout_properties: {grid_position: 'NTDUEO,NBUZNX'}
+      name: asset_drop_down
+      properties: {include_placeholder: true, placeholder: ETH}
+      type: DropDown
+    - layout_properties: {grid_position: 'RCLJSF,KSVKAI'}
+      name: label_4
+      properties: {bold: true, text: Strategy}
+      type: Label
+    - layout_properties: {grid_position: 'RCLJSF,OHUBLI'}
+      name: strategy_drop_down
+      properties: {include_placeholder: true, placeholder: VD}
+      type: DropDown
+    - layout_properties: {grid_position: 'OPKRKJ,EVSJGG'}
+      name: label_5
+      properties: {bold: true, text: 'Timeframe:'}
+      type: Label
+    - layout_properties: {grid_position: 'OPKRKJ,QMBJMY'}
+      name: timeframe_drop_down
+      properties: {include_placeholder: true, placeholder: 30Min}
+      type: DropDown
+    - event_bindings: {click: update_graphs_button_click}
+      layout_properties: {full_width_row: false, grid_position: 'AXALFZ,JCIMPH'}
+      name: update_graphs_button
+      properties: {align: full, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: primary-color, spacing_above: large, spacing_below: small, text: Update Graphs, tooltip: '', underline: false, visible: true}
+      type: Button
+    - event_bindings: {change: file_loader_1_change}
+      layout_properties: {grid_position: 'VBTYBZ,ZIFAFF'}
+      name: file_loader_1
+      properties: {text: Upload Data}
+      type: FileLoader
+    - event_bindings: {click: autoload_button_click}
+      layout_properties: {grid_position: 'VBTYBZ,TPBPSW'}
+      name: autoload_button
+      properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Autoload Data, tooltip: '', underline: false, visible: true}
+      type: Button
+    - event_bindings: {click: test_button_click}
+      layout_properties: {grid_position: 'VBTYBZ,SEVXIS'}
+      name: test_button
+      properties: {align: center, background: '', bold: false, border: '', enabled: true, font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: Test, tooltip: '', underline: false, visible: true}
+      type: Button
+    - event_bindings: {click: backtest_button_click}
+      layout_properties: {grid_position: 'FMFSST,WBDUOH'}
+      name: backtest_button
+      properties: {align: full, role: primary-color, text: Perform Backtest}
+      type: Button
+    layout_properties: {full_width_row: true, grid_position: 'ADVYGS,IAAZBL'}
+    name: card_4
+    properties: {col_widths: '{}', role: card}
+    type: ColumnPanel
+  layout_properties: {slot: default}
+  name: content_panel
+  properties: {col_widths: '{"IAAZBL":10,"QZJAVB":30}'}
+  type: ColumnPanel
+- layout_properties: {slot: nav-right}
+  name: navbar_links
+  properties: {}
+  type: FlowPanel
+- layout_properties: {grid_position: 'PIBJBJ,HAYUWA', slot: title}
+  name: label_1
+  properties: {align: left, background: '', bold: false, border: '', font: '', font_size: null, foreground: '', icon: '', icon_align: left, italic: false, role: null, spacing_above: small, spacing_below: small, text: iMatrix2_ETH_DEV, tooltip: '', underline: false, visible: true}
+  type: Label
+container:
+  data_bindings:
+  - {code: 'self.item[''name'']', property: tag}
+  properties: {html: '@theme:standard-page.html'}
+  type: HtmlTemplate
+is_package: true
