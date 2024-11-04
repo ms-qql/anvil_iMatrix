@@ -169,8 +169,8 @@ db_schema:
     server: full
     title: user_invests
 dependencies: []
-metadata: {logo_img: 'asset:icon bot.png', title: iMatrix2_ETH_DEV}
-name: Clone of iMatrix2_ETH_DEV
+metadata: {logo_img: 'asset:icon bot.png', title: iMatrix2_BTC_DEV}
+name: iMatrix2_BTC_DEV
 package_name: Trading_Dashboard
 renamed: true
 runtime_options:
