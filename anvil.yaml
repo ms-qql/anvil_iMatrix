@@ -178,31 +178,7 @@ runtime_options:
   server_spec: {base: python310-standard}
   server_version: python3-full
   version: 2
-scheduled_tasks:
-- job_id: FVQMDNCD
-  task_name: auto_check_trade
-  time_spec:
-    at: {minute: 37}
-    every: hour
-    n: 1
-- job_id: VPWCWPHB
-  task_name: auto_load_stats
-  time_spec:
-    at: {minute: 9}
-    every: hour
-    n: 1
-- job_id: WEQGJJTC
-  task_name: auto_load_stats
-  time_spec:
-    at: {minute: 39}
-    every: hour
-    n: 1
-- job_id: YKHELWEJ
-  task_name: auto_check_trade
-  time_spec:
-    at: {minute: 7}
-    every: hour
-    n: 1
+scheduled_tasks: []
 services:
 - client_config: {}
   server_config: {}
