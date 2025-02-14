@@ -58,7 +58,7 @@ components:
       type: DropDown
     - layout_properties: {grid_position: 'WDEWNQ,EOVJTJ'}
       name: end_year_drop_down
-      properties: {include_placeholder: true, placeholder: '2025'}
+      properties: {include_placeholder: true, placeholder: '2026'}
       type: DropDown
     - layout_properties: {grid_position: 'KJUATC,XSRKNJ'}
       name: label_7

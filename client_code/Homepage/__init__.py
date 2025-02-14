@@ -14,7 +14,7 @@ import json
 day_list = ['1','2','3','4','5','6','7','8','9','10','11','12','13','14','15','16','17','18','19','20','21','22','23','24','25','26','27','28','29','30','31']
 month_list = ['1','2','3','4','5','6','7','8','9','10','11','12'] 
 year_list_start = ['2023','2024']
-year_list_end = ['2023','2024','2025']
+year_list_end = ['2023','2024','2025','2026']
 asset_list = ['BTC','ETH','SOL']
 strategy_list = ['VD']
 tf_list = ['5Min','10Min','15Min','30Min','45Min','1H']
@@ -71,7 +71,7 @@ class Homepage(HomepageTemplate):
 
   def get_end_date(self):
     # Initial values for drop-down menu
-    year_selected = '2025' 
+    year_selected = '2026' 
     month_selected = '1' 
     day_selected = '1'     
     # Update values in case new field in drop-down is selected
